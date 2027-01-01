@@ -1,16 +1,11 @@
 import { Component, Input } from '@angular/core';
-import { required } from '@angular/forms/signals';
 
 @Component({
   imports: [],
   selector: 'app-square',
-  template: `
-    <p>
-      <button> {{ value }}</button>
-    </p>
-  `,
-  styles: [],
+  templateUrl: './square.component.html',
+  styleUrl: './square.component.scss',
 })
 export class SquareComponent {
-  @Input({required: true}) value!: 'X' | 'O';
+  @Input({ required: true }) value!: 'X' | 'O' | null;
 }
