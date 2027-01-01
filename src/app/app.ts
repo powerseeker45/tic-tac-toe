@@ -1,9 +1,9 @@
 import { Component, signal } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
-import { SquareComponent } from './square/square.component';
+import { BoardComponent } from './board/board.component';
 
 @Component({
-  imports: [RouterOutlet, SquareComponent],
+  imports: [RouterOutlet, BoardComponent],
   selector: 'app-root',
   styleUrl: './app.scss',
   templateUrl: './app.html',
